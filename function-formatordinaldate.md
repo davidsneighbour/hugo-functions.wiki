@@ -2,7 +2,11 @@
 
 _since 1.0.6_
 
-Golangs $date.Format is unable to add ordinal suffixes to dates (like 1st, 2nd, 3rd, 4th). Let’s not judge Golang for that. This function returns a formatted string with this suffix replaced.
+## Description
+
+Golang's $date.Format is unable to add ordinal suffixes to dates (like 1st, 2nd, 3rd, 4th). Let’s not judge Golang for that. This function returns a formatted string with this suffix replaced.
+
+## Example
 
 ```golang
 <span title="{{-
@@ -19,4 +23,6 @@ Golangs $date.Format is unable to add ordinal suffixes to dates (like 1st, 2nd, 
 
 The `%s` in the date formatting string will be replaced with the proper ordinal.
 
-[Read about it on my weblog](https://kollitsch.de/blog/2021/print-ordinal-date-suffixes-in-gohugo/).
+## Links
+
+- [Read about it on my weblog](https://kollitsch.de/blog/2021/print-ordinal-date-suffixes-in-gohugo/).

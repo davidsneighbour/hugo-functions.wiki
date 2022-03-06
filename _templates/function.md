@@ -2,4 +2,22 @@
 
 _since #.#.#_
 
+## Description
+
 Quick description.
+
+## Example
+
+```golang
+something
+```
+
+notes
+
+## Configuration
+
+description
+
+## Links
+
+- [title](link)
