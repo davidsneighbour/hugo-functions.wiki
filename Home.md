@@ -1,1 +1,18 @@
-Welcome to the dnb-hugo-functions wiki!
+## Available Functions
+
+- [[formatOrdinalDate|functions/formatordinaldate]]
+- [[getConfiguration|functions/getconfiguration]]
+- [[getDescription|functions/getdescription]]
+- [[getGitHash|functions/getgithash]]
+- [[getInner|functions/getinner]]
+- [[getJavscript|functions/getjavascript]]
+- [[getJavascriptByBuild|functions/getjavascriptbybuild]]
+- [[getRandomString|functions/getrandomstring]]
+- [[getReadingTime|functions/getreadingtime)]]
+- [[getRemoteImage|functions/getremoteimage]]
+- [[getStylesheet|functions/getstylesheet]]
+- [[getTitle|functions/gettitle]]
+- [[getYear|functions/getyear]]
+- [[isCJK|functions/iscjk]]
+- [[printCommentHeader|functions/printcommentheader]]
+- [[truncate|functions/truncate]]
