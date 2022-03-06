@@ -10,7 +10,7 @@
 - [[getJavscript|function-getjavascript]]
 - [[getJavascriptByBuild|function-getjavascriptbybuild]]
 - [[getRandomString|function-getrandomstring]]
-- [[getReadingTime|function-getreadingtime)]]
+- [[getReadingTime|function-getreadingtime]]
 - [[getRemoteImage|function-getremoteimage]]
 - [[getStylesheet|function-getstylesheet]]
 - [[getTitle|function-gettitle]]
